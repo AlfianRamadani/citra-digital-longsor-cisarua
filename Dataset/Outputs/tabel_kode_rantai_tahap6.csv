@@ -1,0 +1,4 @@
+ID,Panjang kode,Panjang kontur luar (m),Arah 0,Arah 1,Arah 2,Arah 3,Arah 4,Arah 5,Arah 6,Arah 7,Tertutup,Titik OpenCV,Titik sama
+1,521,6075.7,41,89,117,14,40,91,114,15,True,521,True
+2,87,1031.5,11,17,13,2,12,17,12,3,True,87,True
+3,25,303.8,3,1,3,5,4,1,2,6,True,25,True

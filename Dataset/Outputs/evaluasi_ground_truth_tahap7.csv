@@ -1,0 +1,3 @@
+Metode,TP,FP,FN,TN,IoU,Presisi,Recall,Akurasi keseluruhan,Jumlah piksel acuan
+Metode A: Otsu,1954,291,647,95292,0.6757,0.8704,0.7512,0.9904,98184
+Metode B: Otsu + morfologi + histeresis,2253,321,348,95262,0.771,0.8753,0.8662,0.9932,98184
