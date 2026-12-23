@@ -17,9 +17,27 @@ Pipeline deteksi longsor berbasis citra Sentinel-2 L2A di Desa Pasirlangu, Cisar
 
 **Anggota kelompok:** Alfian Ramadani · Ahmad Rafif Rafi · James Alvaro Gavriel Pulung
 
+## Struktur Repo
+
+```
+├── PCD_B8_Project.ipynb        # Notebook pipeline (Tahap 0–7)
+├── Document/
+│   └── Proposal_PCD_B8.docx    # Proposal project
+└── Dataset/
+    ├── geojson/                # Poligon AOI (batas kajian)
+    ├── Analytics/              # Band Sentinel-2 per scene (B02–B08, SCL, True Color)
+    │   ├── PreEvent (6 Agustus 2025)
+    │   ├── PreEvent (26 Agustus 2025)
+    │   ├── PostEvent (17 Februari 2026)
+    │   └── PostEvent (14 Maret 2026)
+    ├── Raw/                    # Pratinjau True Color per tanggal
+    ├── Pengambilan Dataset/    # Dokumentasi proses pengambilan data
+    └── Outputs/                # Hasil pipeline: peta, poligon GeoJSON, mask, tabel CSV, array .npy
+```
+
 ## Menjalankan
 
-Buka `PCD_B8_Project.ipynb` di Google Colab, jalankan seluruh cell berurutan dari Tahap 0. Dataset dipuat dari Google Drive (`Project PCD/Dataset`).
+Buka `PCD_B8_Project.ipynb` di Google Colab, jalankan seluruh cell berurutan dari Tahap 0. Dataset dipuat dari Google Drive (`Project PCD/Dataset`) — struktur folder di repo ini sama persis dengan versi Drive-nya, sehingga isi repo bisa langsung dipakai sebagai pengganti data Drive.
 
 ## Dependensi
 

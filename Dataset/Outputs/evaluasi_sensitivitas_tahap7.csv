@@ -1,0 +1,8 @@
+Skenario Uji,Konfigurasi,Jumlah Objek,Luas (ha),Selisih vs Utama (%),IoU vs Utama
+Ablasi: Otsu Manual Saja,T = 0.5800,57,22.45,-12.78,0.7391
+Ablasi: Otsu + Morfologi Manual,T = 0.5800,15,20.84,-19.04,0.7651
+Model Utama: Histeresis Standar,"T = 0.5800, rasio 0.52",3,25.74,0.0,1.0
+Sensitivitas: T Otsu -10%,"T = 0.5220, rasio 0.52",7,27.69,7.58,0.9296
+Sensitivitas: T Otsu +10%,"T = 0.6380, rasio 0.52",3,25.52,-0.85,0.9915
+Sensitivitas: Histeresis Longgar (0.45T),"T = 0.5800, rasio 0.45",3,27.17,5.56,0.9474
+Sensitivitas: Histeresis Ketat (0.60T),"T = 0.5800, rasio 0.60",3,25.36,-1.48,0.9852

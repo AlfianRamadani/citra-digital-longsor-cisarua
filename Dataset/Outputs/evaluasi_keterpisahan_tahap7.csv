@@ -1,0 +1,5 @@
+Fitur,Mean Longsor,Std Longsor,Mean Latar Belakang,Std Latar Belakang,Cohen's d,Keterpisahan
+Penurunan Vegetasi (dNDVI),-0.6079,0.1753,-0.0403,0.1105,3.87,Sangat kuat
+Kenaikan Reflektansi Merah (dB04),0.1179,0.0398,0.0108,0.0198,3.41,Sangat kuat
+Kemerahan Tanah Post (a* Lab),7.4831,2.583,-6.2875,4.5127,3.75,Sangat kuat
+Pergeseran Warna (Delta E Lab),27.9068,8.6293,4.5404,5.3321,3.26,Sangat kuat

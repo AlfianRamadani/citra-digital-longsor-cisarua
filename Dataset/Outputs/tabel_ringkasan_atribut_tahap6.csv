@@ -1,0 +1,4 @@
+ID,Kategori,Luas (ha),Keliling (m),Sumbu Mayor (m),Sumbu Minor (m),Elongasi,Azimut (°),dNDVI,Delta E (Lab),Lintang (°),Bujur (°)
+1,Koridor Longsor Utama,22.34,6037.1,2217.7,556.2,3.99,29.3,-0.6,28.0,-6.78955,107.54694
+2,Koridor Longsor Utama,2.78,1031.5,440.2,125.1,3.52,47.4,-0.692,28.71,-6.7762,107.55271
+3,Segmen Longsor Sekunder,0.62,303.8,131.3,60.9,2.15,127.4,-0.513,20.96,-6.79746,107.54618
