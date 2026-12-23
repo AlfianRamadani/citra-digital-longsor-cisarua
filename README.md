@@ -1,0 +1,26 @@
+# Project Tugas Besar B8 — Citra Digital Longsor Cisarua
+
+**Pengolahan Citra Digital (IF2514505)** — Program Studi Informatika, Institut Teknologi Kalimantan
+
+Pipeline deteksi longsor berbasis citra Sentinel-2 L2A di Desa Pasirlangu, Cisarua. Empat scene (Pre-Event & Post-Event) diproses dari akuisisi sampai peta final:
+
+| Tahap | Isi |
+|---|---|
+| 0 | Persiapan library & reproducibility (Google Colab) |
+| 1 | Akuisisi citra Sentinel-2 + poligon AOI |
+| 2 | Eksplorasi dataset & audit awan resmi SCL |
+| 3 | Prapemrosesan: grid UTM 48S 10 m, masking awan, koreksi radiometrik |
+| 4 | Segmentasi longsor: ΔNDVI, ΔB04, ciri warna tanah |
+| 5 | Ekstraksi fitur: metrik geometri (ha, m, azimut) & deskriptor CIE L\*a\*b\* |
+| 6 | Representasi & pemetaan hasil akhir (GeoTIFF, GeoJSON) |
+| 7 | Evaluasi: Cohen's d, ablasi metode, analisis sensitivitas ambang |
+
+**Anggota kelompok:** Alfian Ramadani · Ahmad Rafif Rafi · James Alvaro Gavriel Pulung
+
+## Menjalankan
+
+Buka `PCD_B8_Project.ipynb` di Google Colab, jalankan seluruh cell berurutan dari Tahap 0. Dataset dipuat dari Google Drive (`Project PCD/Dataset`).
+
+## Dependensi
+
+`rasterio`, `geopandas`, `numpy`, `pandas`, `matplotlib`, `opencv-python`, `scipy`, `scikit-image` — dipasang otomatis di Tahap 0.
